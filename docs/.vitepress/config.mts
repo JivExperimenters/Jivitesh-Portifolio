@@ -1,7 +1,7 @@
 import { defineConfig } from "vitepress";
 
 export default defineConfig({
-  title: "Jivitesh | Product Design Portfolio",
+  title: "Jivitesh | Portfolio",
   description:
     "My work in AI product interaction, mobile UX, creative tools, and interactive storytelling.",
   base: "/Jivitesh-Portifolio/",
