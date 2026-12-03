@@ -15,7 +15,7 @@ This repository is my working portfolio and research site. I use it to explain t
 - **Selected Work (with In-Repo Screenshots):** [Projects I can currently show](docs/work.md)
 - **All 3 IS117 Course Repositories & Professional Profiles:**
   - **GitHub Profile:** [github.com/JivExperimenters](https://github.com/JivExperimenters)
-  - **LinkedIn Profile:** [linkedin.com/in/jivitesh-duddu](https://www.linkedin.com/in/jivitesh-duddu)
+  - **LinkedIn Profile:** [linkedin.com/in/jivitesh-duddu](https://www.linkedin.com/in/jivitesh-duddu-4001b0320/)
   - **Project 1 (Individual T-Shirt Store & SQLite App):** [JivExperimenters/T-Shirt](https://github.com/JivExperimenters/T-Shirt) · [Live Site](https://jivexperimenters.github.io/T-Shirt/)
   - **Project 2 (Individual Portfolio):** [JivExperimenters/Jivitesh-Portifolio](https://github.com/JivExperimenters/Jivitesh-Portifolio) · [Live Site](https://jivexperimenters.github.io/Jivitesh-Portifolio/)
   - **Project 3 (Shared Group Business Site):** Tracked in [docs/plan.md](docs/plan.md) (links shared group repository, team member GitHub usernames, and my verified commits/issues)

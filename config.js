@@ -1,13 +1,14 @@
 import { defineConfig } from "vitepress";
 
 export default defineConfig({
-  title: "Jivitesh | Product Design Portfolio",
+  title: "Jivitesh | Product Design & AI Portfolio",
   description:
-    "AI Product Design & Interactive Web Prototyping portfolio, Career Research, Portfolio Plan, and Readable Résumé.",
+    "Product Design & AI/Software Engineering portfolio, Career Research, Portfolio Plan, Build A/B, and Readable Résumé.",
   base: "/Jivitesh-Portifolio/",
   themeConfig: {
     nav: [
       { text: "Home", link: "/" },
+      { text: "Build A/B", link: "/build" },
       { text: "Portfolio Plan", link: "/plan" },
       { text: "Career Research", link: "/research/career" },
       { text: "Selected Work", link: "/work" },
@@ -15,10 +16,11 @@ export default defineConfig({
     ],
     sidebar: [
       {
-        text: "Portfolio & Plan",
+        text: "Portfolio, Plan & Build A/B",
         items: [
           { text: "Home", link: "/" },
-          { text: "Portfolio Plan (Nov 17)", link: "/plan" },
+          { text: "Build A/B Record", link: "/build" },
+          { text: "Portfolio Plan", link: "/plan" },
           { text: "Career Research", link: "/research/career" },
           { text: "Selected Work", link: "/work" },
           { text: "Readable Résumé", link: "/resume" },
