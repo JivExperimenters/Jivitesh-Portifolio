@@ -9,8 +9,9 @@ This repository is my working portfolio and research site. I use it to explain t
 ## Visit the portfolio & professional materials (Nov 17 Plan Update)
 
 - **Published VitePress site:** [Open the VitePress portfolio](https://jivexperimenters.github.io/Jivitesh-Portifolio/)
-- **Portfolio Plan (Nov 17 Checkpoint):** [Two approaches, 5 user stories, observable checks & professional destinations](docs/plan.md)
-- **Readable Online Résumé:** [Open browser-readable résumé](docs/resume.md)
+- **Build A/B (direct assignment link):** [Open both live portfolio layouts and their setup](https://jivexperimenters.github.io/Jivitesh-Portifolio/build)
+- **Portfolio Plan:** [Two approaches, user stories, observable checks & professional destinations](./plan%20(1).md)
+- **Readable Online Résumé:** [Open browser-readable résumé](https://jivexperimenters.github.io/Jivitesh-Portifolio/resume)
 - **Career Research:** [How I compared employer descriptions & local NYC/NJ entry routes](docs/research/career.md)
 - **Selected Work (with In-Repo Screenshots):** [Projects I can currently show](docs/work.md)
 - **All 3 IS117 Course Repositories & Professional Profiles:**
@@ -18,7 +19,11 @@ This repository is my working portfolio and research site. I use it to explain t
   - **LinkedIn Profile:** [linkedin.com/in/jivitesh-duddu](https://www.linkedin.com/in/jivitesh-duddu-4001b0320/)
   - **Project 1 (Individual T-Shirt Store & SQLite App):** [JivExperimenters/T-Shirt](https://github.com/JivExperimenters/T-Shirt) · [Live Site](https://jivexperimenters.github.io/T-Shirt/)
   - **Project 2 (Individual Portfolio):** [JivExperimenters/Jivitesh-Portifolio](https://github.com/JivExperimenters/Jivitesh-Portifolio) · [Live Site](https://jivexperimenters.github.io/Jivitesh-Portifolio/)
-  - **Project 3 (Shared Group Business Site):** Tracked in [docs/plan.md](docs/plan.md) (links shared group repository, team member GitHub usernames, and my verified commits/issues)
+  - **Project 3 (Shared Group Business Site):** [ClubThread Quotes case study](docs/build-a.md) · [JivExperimenters/group-business](https://github.com/JivExperimenters/group-business) · [Published research site](https://jivexperimenters.github.io/group-business/)
+
+## What I built and how AI helped
+
+I chose the two portfolio structures from my plan: **Build A** leads with case studies; **Build B** presents work as an even-weight gallery. I made the project and content decisions, wrote the project summaries, and checked repository details and live links. I used ChatGPT, GitHub Copilot, and Gemini to help organize page structure and refine wording; I reviewed the output against my project records and labeled unfinished group features as planned. The portfolio-layout classmate comparison has **not** been run, so there are no peer results or final layout choice claimed here.
 
 ## What I am exploring (National Benchmarks & Local NYC/NJ Entry Routes)
 

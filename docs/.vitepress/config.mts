@@ -9,6 +9,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: "Home", link: "/" },
+      { text: "Build A/B", link: "/build" },
+      { text: "Résumé", link: "/resume" },
       { text: "Career research", link: "/research/career" },
       { text: "Selected work", link: "/work" },
       {
@@ -31,6 +33,8 @@ export default defineConfig({
           items: [
             { text: "Selected work", link: "/work" },
             { text: "Career research", link: "/research/career" },
+            { text: "Build A/B", link: "/build" },
+            { text: "Résumé", link: "/resume" },
           ],
         },
       ],

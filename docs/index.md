@@ -11,8 +11,11 @@ hero:
       text: Explore selected work
       link: /work
     - theme: alt
-      text: Read my career research
-      link: /research/career
+      text: Compare Build A/B
+      link: /build
+    - theme: alt
+      text: Read my résumé
+      link: /resume
 features:
   - title: AI product thinking
     details: Framing response states, recovery paths, and the decisions people need to make in AI-assisted flows.
@@ -49,6 +52,8 @@ features:
 Read the [career research](./research/career) for the source details, evidence and assumptions, or see [selected work](./work) and what each artifact does—and does not—show.
 
 ## Selected work
+
+Compare the two portfolio layouts in the [Build A/B hub](./build). Both include my individual T-shirt project, the in-progress group project, a readable résumé, and links to my professional profiles and repositories.
 
 <div class="project-grid">
   <a class="project-card" href="https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1" target="_blank" rel="noreferrer">
