@@ -3,11 +3,11 @@
 **Enterprise AI student · AI product interaction · Interactive web prototyping**<br>
 Parsippany, New Jersey · Newark / NYC metro
 
-[GitHub](https://github.com/JivExperimenters) · [LinkedIn](https://www.linkedin.com/in/jivitesh-duddu) · [Portfolio](https://jivexperimenters.github.io/Jivitesh-Portifolio/build) · [Résumé source](https://github.com/JivExperimenters/Jivitesh-Portifolio/blob/main/resume.md)
+[GitHub](https://github.com/JivExperimenters) · [LinkedIn](https://www.linkedin.com/in/jivitesh-duddu-4001b0320/) · [Portfolio](https://jivexperimenters.github.io/Jivitesh-Portifolio/build) · [Résumé source](https://github.com/JivExperimenters/Jivitesh-Portifolio/blob/main/resume.md)
 
 ## Summary
 
-Sophomore Bachelor of Science in Enterprise AI student at New Jersey Institute of Technology with software development internship experience at BizFirst AI. Interested in AI product design, interface design, and interactive web prototypes. Building experience through Figma concepts, web projects, research, and interactive games.
+I am a sophomore studying Enterprise AI at NJIT, with software development internship experience at BizFirst AI. I am interested in AI product design, interface design, and interactive web prototypes. My projects include Figma concepts, web applications, research, and games.
 
 ## Education
 
@@ -33,13 +33,13 @@ Bachelor of Science in Enterprise AI · Sep 2025 – May 2029
 
 ### ComfyCloth 404 — Individual T-shirt store
 
-Researched three apparel retailers and documented twelve observations. Built two live storefront layouts using shared catalog, pricing, validation, and browser-storage logic. Checked pricing behavior, invalid inputs, and saved demo-order history after reload.
+I researched three apparel retailers and recorded twelve observations. I built two live storefront versions with shared catalog, pricing, validation, and browser-storage code. I tested prices, totals, invalid entries, and saved-order history after reload in both live versions.
 
 [Repository](https://github.com/JivExperimenters/T-Shirt) · [Live Version A](https://jivexperimenters.github.io/T-Shirt/version-a.html) · [Live Version B](https://jivexperimenters.github.io/T-Shirt/version-b.html)
 
 ### ClubThread Quotes — Shared group project
 
-Collaborative campus-club merchandise quote concept. My contributions include repository setup, VitePress and GitHub Pages setup, Custom Ink and Printful research, architecture, and co-QA. The five-input estimator, itemized demo estimate, and saved request queue are planned; the published site currently documents research and requirements.
+I contributed repository and Pages setup, Custom Ink and Printful research, architecture, quote and persistence patterns, and quality checks. The five-input estimator, itemized demo estimate, and saved request queue are planned. The published site currently documents the research and requirements.
 
 [Repository](https://github.com/JivExperimenters/group-business) · [Published research site](https://jivexperimenters.github.io/group-business/)
 

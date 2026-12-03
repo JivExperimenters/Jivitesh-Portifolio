@@ -7,7 +7,7 @@ description: "A case-study-first portfolio layout featuring my T-shirt project a
 
 **AI product interaction · interface design · interactive web prototypes**
 
-This layout leads with two course projects and explains the problem, my contribution, and what is finished versus still planned. It follows the case-study-first approach in my plan.
+Build A puts my two course projects first. Each case study explains what I made, what I contributed, and what is finished or still planned.
 
 <div class="build-nav">
   <a href="./build">A/B overview</a>
@@ -17,13 +17,13 @@ This layout leads with two course projects and explains the problem, my contribu
 
 ## Individual case study · ComfyCloth 404 T-shirt store
 
-**Question:** How can a first-time shopper compare original graphic tees, understand size pricing, and see an honest total before placing a demo order?
+**Question:** How can a shopper compare graphic tees, understand size pricing, and see a clear total before placing a demo order?
 
-### What I did
+### My work
 
-- Independently compared three apparel retailers and documented twelve page observations (`E01–E12`), separating captured evidence from interpretation.
-- Designed and built two storefront layouts that reuse one catalog, pricing, validation, and browser-storage module.
-- Tested size and price updates, checkout totals, invalid entries, and order persistence across reloads. The saved-order history was checked in both live versions.
+- I compared three apparel retailers and recorded twelve observations (`E01–E12`), separating what I saw from my interpretation.
+- I designed and built two storefront versions that share the same catalog, pricing, validation, and browser-storage code.
+- I tested prices, totals, invalid entries, and saved-order history after reload in both live versions.
 
 ### Finished and current
 
@@ -34,29 +34,29 @@ This layout leads with two course projects and explains the problem, my contribu
 
 ## Shared case study · ClubThread Quotes
 
-**Question:** What should a campus club organizer provide to get a useful custom-shirt estimate without a chain of back-and-forth emails?
+**Question:** What information does a campus club need to request a useful custom-shirt estimate?
 
 ### What I contributed
 
-- Set up the group repository, VitePress site, and GitHub Pages deployment.
-- Audited Custom Ink and Printful, then adapted the quote-flow and persistence patterns I explored in my individual T-shirt project.
-- Share development, architecture, and quality checks with my teammate **Minh Nguyen (`@mnguyenht`)**, who leads the Bonfire research and quote-form design.
+- I set up the group repository, VitePress site, and GitHub Pages deployment.
+- I researched Custom Ink and Printful, contributed to the architecture, and adapted quote and data-persistence patterns from my T-shirt project.
+- I work with **Minh Nguyen (`@mnguyenht`)** on development and quality checks. Minh leads the Bonfire research and quote-form design.
 
 ### Finished and planned
 
-- **Finished:** Competitor research, documented requirements, team roles, and the published [group research site](https://jivexperimenters.github.io/group-business/).
-- **In progress / planned:** The five-input quote estimator, itemized demo estimate, saved shop-request queue, and peer check. These are proposals, not completed features or validated user needs.
+- **Finished:** Competitor research, requirements, team roles, and the published [group research site](https://jivexperimenters.github.io/group-business/).
+- **Planned:** The five-input quote estimator, itemized demo estimate, saved shop-request queue, and peer check. These are not completed or user-validated.
 - **Repository:** [JivExperimenters/group-business](https://github.com/JivExperimenters/group-business)
 - **Pricing note:** Example prices and proposed estimates are for classroom demonstration, not live merchant quotes.
 
 ## What I built and how AI helped
 
-I made the research, design, implementation, and scope decisions described above; I checked the T-shirt tests and the group repository’s documented roles and project status before writing these summaries. I used ChatGPT, GitHub Copilot, and Gemini for help organizing page structure, drafting and tightening copy, and formatting content. I reviewed those suggestions against the source repositories and removed claims that were not supported. AI did not conduct the retailer research, make the project decisions, or run the classmate comparison for these portfolio layouts.
+I created my individual projects, did portfolio and job research, chose color directions, and made project-specific fixes. Gemini helped me draft README and Markdown content, set up VitePress pages, and organize research and GitHub content. Copilot helped me upgrade and fix pages, resolve errors, and consider decisions using the assignment rubric. I reviewed the AI-assisted work and made the final project decisions. I have not run the classmate comparison for these portfolio layouts.
 
 ## Professional materials
 
 - [Readable résumé](./resume)
-- [LinkedIn](https://www.linkedin.com/in/jivitesh-duddu) · [GitHub profile](https://github.com/JivExperimenters)
+- [LinkedIn](https://www.linkedin.com/in/jivitesh-duddu-4001b0320/) · [GitHub profile](https://github.com/JivExperimenters)
 - [T-shirt repository](https://github.com/JivExperimenters/T-Shirt) · [Group repository](https://github.com/JivExperimenters/group-business) · [Portfolio repository](https://github.com/JivExperimenters/Jivitesh-Portifolio)
 
 See the [Build A/B hub](./build) for setup and the portfolio-layout check status.
