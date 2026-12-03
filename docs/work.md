@@ -4,6 +4,8 @@ These projects are examples of what I have made so far, not a claim that every a
 
 ## Idea Thinker — guided ideation concept
 
+[![](/projects/idea-thinker.png "Idea Thinker preview")](/projects/idea-thinker.png)
+
 [Open my Figma file](https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1)
 
 This is the project I want to develop into my focused AI product case study. The existing screens explore Guided Thinking, Movie Twist, and word-game modes. For me, the central design question is not “How do I add AI?” but “How can a guided interaction help someone move from a vague idea to a next step without obscuring what the tool is doing?”
@@ -12,11 +14,15 @@ This is the project I want to develop into my focused AI product case study. The
 
 ## Offline TV — media hub flows
 
+[![](/projects/offline-tv.png "Offline TV preview")](/projects/offline-tv.png)
+
 [Open my Figma file](https://www.figma.com/design/1dhaIImEsfI7EQQCd9t8kF/OFFLINE-TV?node-id=0-1&p=f&t=QdVnJVRqyrqCE2mm-0)
 
 I use this multi-screen concept to show my interest in navigation and organizing multiple kinds of content. It is useful supporting evidence for interface planning, but I have not presented it as evidence of a finished mobile design system or a user-tested navigation model.
 
 ## AppAssemblers — AI-assisted prototype
+
+[![](/projects/app-assemblers.png "AppAssemblers preview")](/projects/app-assemblers.png)
 
 [Open AppAssemblers](https://app-assemblers.lovable.app/chat/3024b72a-955d-43df-a1ad-d493237cf2c7)
 
