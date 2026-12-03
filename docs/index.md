@@ -1,13 +1,30 @@
 ---
+layout: home
 title: Jivitesh | Portfolio
 titleTemplate: AI product interaction and creative tools
+hero:
+  name: Jivitesh Duddu
+  text: Designing clear, useful AI interactions
+  tagline: I explore how consumer apps and creative tools can help people move from a rough idea to a useful next step.
+  actions:
+    - theme: brand
+      text: Explore selected work
+      link: /work
+    - theme: alt
+      text: Read my career research
+      link: /research/career
+features:
+  - title: AI product thinking
+    details: Framing response states, recovery paths, and the decisions people need to make in AI-assisted flows.
+  - title: Interactive interfaces
+    details: Mobile concepts, navigation systems, creative tools, games, and prototypes built to make state and feedback visible.
+  - title: Evidence before claims
+    details: Research that separates what is observed, what is inferred, and what still needs to be tested.
 ---
 
-# Jivitesh's portfolio: AI product interaction and creative tools
+# Portfolio overview
 
 **IS117-007 · Portfolio and research record**
-
-I am exploring how consumer apps and creative tools can help someone move from a rough idea to a useful next step. This portfolio connects the projects I can show with the research and design questions I want to investigate next.
 
 **Finding:** My current work is strongest as evidence of interface concepts, creative interaction, and prototyping. *Idea Thinker* is the clearest next case study: I want to explore how someone can continue when an AI-assisted flow is empty, loading, or unhelpful. Those response states and the peer usability check are planned, not completed or tested.
 
@@ -33,12 +50,32 @@ Read the [career research](./research/career) for the source details, evidence a
 
 ## Selected work
 
-| Project | Why it is here | Current limit |
-|---|---|---|
-| [Idea Thinker — Figma](https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1) | Guided ideation concept and the strongest starting point for the planned case study. | Not a working AI service or a tested flow. |
-| [Offline TV — Figma](https://www.figma.com/design/1dhaIImEsfI7EQQCd9t8kF/OFFLINE-TV?node-id=0-1&p=f&t=QdVnJVRqyrqCE2mm-0) | Multi-screen media concept showing navigation and content organization. | Not evidence of a tested navigation model or complete design system. |
-| [AppAssemblers](https://app-assemblers.lovable.app/chat/3024b72a-955d-43df-a1ad-d493237cf2c7) | An example of AI-assisted prototyping. | Does not establish reliable AI behavior or production engineering. |
-| [Interactive games and stories](https://jiviteshdjollygamers.itch.io/) | Creative work connected to choice, state, feedback, and progression. | Adjacent evidence, not user research for an AI product. |
+<div class="project-grid">
+  <a class="project-card" href="https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1" target="_blank" rel="noreferrer">
+    <img src="/projects/idea-thinker.png" alt="Idea Thinker project preview">
+    <div class="project-card__body">
+      <p class="project-card__eyebrow">AI concept · Figma</p>
+      <h3>Idea Thinker</h3>
+      <p>Guided ideation screens for the clearest next step in my portfolio.</p>
+    </div>
+  </a>
+  <a class="project-card" href="https://www.figma.com/design/1dhaIImEsfI7EQQCd9t8kF/OFFLINE-TV?node-id=0-1&p=f&t=QdVnJVRqyrqCE2mm-0" target="_blank" rel="noreferrer">
+    <img src="/projects/offline-tv.png" alt="Offline TV project preview">
+    <div class="project-card__body">
+      <p class="project-card__eyebrow">Mobile media · Figma</p>
+      <h3>Offline TV</h3>
+      <p>A multi-screen concept for browsing and organizing media.</p>
+    </div>
+  </a>
+  <a class="project-card" href="https://app-assemblers.lovable.app/chat/3024b72a-955d-43df-a1ad-d493237cf2c7" target="_blank" rel="noreferrer">
+    <img src="/projects/app-assemblers.png" alt="AppAssemblers project preview">
+    <div class="project-card__body">
+      <p class="project-card__eyebrow">AI-assisted prototype</p>
+      <h3>AppAssemblers</h3>
+      <p>An experiment in building and sharing an interactive app quickly.</p>
+    </div>
+  </a>
+</div>
 
 ## Review route and status
 
