@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layout B — Jivitesh Duddu | Flat Project Gallery</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --header: #0f172a;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --done-bg: #dcfce7;
+      --done-ink: #166534;
+      --wip-bg: #fef3c7;
+      --wip-ink: #92400e;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      font-size: 16px;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: #f59e0b;
+      color: #000;
+      padding: 10px 16px;
+      font-weight: 700;
+      z-index: 100;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 12px; top: 12px; }
+
+    header {
+      background: var(--header);
+      color: #fff;
+      padding: 20px;
+    }
+    .header-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    .header-inner h1 {
+      margin: 0;
+      font-size: 1.35rem;
+    }
+    .header-inner p {
+      margin: 4px 0 0;
+      color: #cbd5e1;
+      font-size: 0.94rem;
+    }
+    .header-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .header-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 8px 12px;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .header-links a.highlight {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+
+    .quick-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .filter-btn {
+      min-height: 42px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .filter-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.hidden { display: none; }
+    .card img {
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+      display: block;
+    }
+    .card-placeholder {
+      width: 100%;
+      height: 120px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #0f172a, #0f766e);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-right: 6px;
+      margin-bottom: 8px;
+    }
+    .tag-done { background: var(--done-bg); color: var(--done-ink); }
+    .tag-wip { background: var(--wip-bg); color: var(--wip-ink); }
+    .tag-cat { background: var(--accent-soft); color: var(--accent); }
+    .card h2 {
+      font-size: 1.08rem;
+      margin: 0 0 6px;
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .panel h2 { margin: 0 0 10px; font-size: 1.2rem; }
+    .panel ul { margin: 6px 0 0; padding-left: 20px; }
+    .panel li { margin-bottom: 6px; font-size: 0.95rem; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to project gallery</a>
+
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1>Jivitesh Duddu — Layout B: Flat Project Gallery</h1>
+        <p>NJIT BS in Enterprise AI · Product Design &amp; AI/Software Engineering Internships (NYC/NJ)</p>
+      </div>
+      <div class="header-links">
+        <a href="./resume.html">Résumé Draft</a>
+        <a href="https://github.com/JivExperimenters" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="highlight" href="./layout-a.html">Compare Layout A</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="quick-bar" aria-label="Course repositories and build record">
+      <strong>All 3 IS117 Repositories:</strong>
+      <div class="quick-links">
+        <a href="https://github.com/JivExperimenters/T-Shirt" target="_blank" rel="noopener">T-Shirt Repo</a>
+        <a href="https://github.com/JivExperimenters/group-business" target="_blank" rel="noopener">Group Business Repo</a>
+        <a href="https://github.com/JivExperimenters/Jivitesh-Portifolio" target="_blank" rel="noopener">Portfolio Repo</a>
+        <a href="./build.html">Build A/B Record</a>
+      </div>
+    </section>
+
+    <div class="filter-bar" role="group" aria-label="Filter projects by category">
+      <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Projects (8)</button>
+      <button class="filter-btn" type="button" data-filter="course" aria-pressed="false">IS117 Course Projects (3)</button>
+      <button class="filter-btn" type="button" data-filter="ux" aria-pressed="false">UX &amp; AI Figma (2)</button>
+      <button class="filter-btn" type="button" data-filter="apps" aria-pressed="false">Web Apps &amp; Games (3)</button>
+    </div>
+
+    <section class="gallery" aria-label="Project cards">
+      <!-- Card 1: T-Shirt Store -->
+      <article class="card" data-cat="course">
+        <div>
+          <div class="card-placeholder">IS117 T-Shirt Store<br>Modernist Checkout &amp; Persistence</div>
+          <span class="tag tag-done">Finished Demo</span>
+          <span class="tag tag-cat">IS117 Course</span>
+          <h2>IS117 Individual T-Shirt Store</h2>
+          <p><strong>My part:</strong> Sole developer &amp; researcher. Audited 3 apparel sites (E01–E12) and built a fee-free demo checkout using JS <code>localStorage</code> + SQLite persistence.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://jivexperimenters.github.io/T-Shirt/" target="_blank" rel="noopener">Live Site</a>
+          <a href="https://github.com/JivExperimenters/T-Shirt" target="_blank" rel="noopener">Code Repo</a>
+        </div>
+      </article>
+
+      <!-- Card 2: Group Business -->
+      <article class="card" data-cat="course">
+        <div>
+          <div class="card-placeholder">ClubThread Quotes<br>Campus Club Merch Estimator</div>
+          <span class="tag tag-wip">In Progress</span>
+          <span class="tag tag-cat">IS117 Group</span>
+          <h2>ClubThread Quotes (Group Business)</h2>
+          <p><strong>My part:</strong> Repo/VitePress setup, Custom Ink &amp; Printful audits, and quote-persistence design (with Minh Nguyen). <strong>Finished:</strong> Research &amp; docs. <strong>Planned:</strong> Live quote calculator.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://jivexperimenters.github.io/group-business/" target="_blank" rel="noopener">Current Site</a>
+          <a href="https://github.com/JivExperimenters/group-business" target="_blank" rel="noopener">Code Repo</a>
+        </div>
+      </article>
+
+      <!-- Card 3: Portfolio Repo -->
+      <article class="card" data-cat="course">
+        <div>
+          <div class="card-placeholder">Portfolio &amp; Build A/B<br>VitePress + Standalone HTML</div>
+          <span class="tag tag-done">Finished</span>
+          <span class="tag tag-cat">IS117 Portfolio</span>
+          <h2>Career Research &amp; Portfolio Site</h2>
+          <p><strong>My part:</strong> Built dual-track (Product Design + AI/SWE) career research, readable résumé draft, and both standalone A/B layouts deployed on GitHub Pages.</p>
+        </div>
+        <div class="card-links">
+          <a href="./build.html">Build A/B Record</a>
+          <a href="https://github.com/JivExperimenters/Jivitesh-Portifolio" target="_blank" rel="noopener">Code Repo</a>
+        </div>
+      </article>
+
+      <!-- Card 4: Idea Thinker -->
+      <article class="card" data-cat="ux">
+        <div>
+          <img src="./screenshots/idea-thinker.png" alt="Idea Thinker Figma wireframes" />
+          <span class="tag tag-done">Finished Wireframes</span>
+          <span class="tag tag-cat">UX &amp; AI</span>
+          <h2>Idea Thinker — 3-State AI Ideation</h2>
+          <p><strong>My part:</strong> Sole Figma designer. Designed empty starter chips, visible loading, and inline recovery bar; 5-peer usability check is planned.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1" target="_blank" rel="noopener">Open Figma</a>
+        </div>
+      </article>
+
+      <!-- Card 5: Offline TV -->
+      <article class="card" data-cat="ux">
+        <div>
+          <img src="./screenshots/offline-tv.png" alt="Offline TV Figma wireframes" />
+          <span class="tag tag-done">Finished Wireframes</span>
+          <span class="tag tag-cat">UX Architecture</span>
+          <h2>Offline TV — 10-Screen Media Hub</h2>
+          <p><strong>My part:</strong> Designed a 10-screen media navigation hierarchy in Figma across Movies, Music, Games, and Education.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://www.figma.com/design/1dhaIImEsfI7EQQCd9t8kF/OFFLINE-TV?node-id=0-1&p=f&t=QdVnJVRqyrqCE2mm-0" target="_blank" rel="noopener">Open Figma</a>
+        </div>
+      </article>
+
+      <!-- Card 6: The Reckoner -->
+      <article class="card" data-cat="apps">
+        <div>
+          <img src="./screenshots/the-reckoner.png" alt="The Reckoner web app screenshot" />
+          <span class="tag tag-done">Live App</span>
+          <span class="tag tag-cat">Web App</span>
+          <h2>The Reckoner &amp; Momentum Lab</h2>
+          <p><strong>My part:</strong> Deployed no-login interactive web apps hosted on Base44 and Netlify.</p>
+        </div>
+        <div class="card-links">
+          <a href="https://reckoner-son-of-soil.base44.app/" target="_blank" rel="noopener">The Reckoner</a>
+          <a href="https://momentumlab1.netlify.app/" target="_blank" rel="noopener">Momentum Lab</a>
+        </div>
+      </article>
+
+      <!-- Card 7: Only Winners Play -->
+      <article class="card" data-cat="apps">
+        <div>
+          <img src="./screenshots/only-winners.png" alt="Only Winners Play web app screenshot" />
+          <span class="tag tag-done">Live App</span>
+          <span class="tag tag-cat">Web App</span>
+          <h2>Only Winners Play + AppAssemblers</h2>
+          <p><strong>My part:</strong> Live Base44 web app plus archived screenshot of AppAssemblers (kept as image because Lovable requires login).</p>
+        </div>
+        <div class="card-links">
+          <a href="https://only-winners-play.base44.app" target="_blank" rel="noopener">Open App</a>
+          <a href="./screenshots/app-assemblers.png" target="_blank" rel="noopener">Archived Preview</a>
+        </div>
+      </article>
+
+      <!-- Card 8: itch.io Games -->
+      <article class="card" data-cat="apps">
+        <div>
+          <img src="./screenshots/save-the-apple.png" alt="Save the Apple gameplay screenshot" />
+          <span class="tag tag-done">6 Playable Builds</span>
+          <span class="tag tag-cat">Ren'Py / Python</span>
+          <h2>6 Indie Games on itch.io</h2>
+          <p><strong>My part:</strong> Coded branching narrative and variable-state visual novels in Ren'Py (<em>Birds View</em>, <em>Save the Apple</em>, <em>Systematic Arcs</em>, and more).</p>
+        </div>
+        <div class="card-links">
+          <a href="https://jiviteshdjollygamers.itch.io/" target="_blank" rel="noopener">Play on itch.io</a>
+        </div>
+      </article>
+    </section>
+
+
+    <section class="panel" aria-labelledby="b-res-heading">
+      <h2 id="b-res-heading">Résumé Draft Snapshot (NJIT Enterprise AI · BizFirst AI Intern)</h2>
+      <ul>
+        <li><strong>Education:</strong> NJIT — BS in Enterprise AI (Sep '25 – May '29; CS 100, CS 113, CS 114, IT 310, IS 117; IGDA, ACM, SIGCHI) &amp; Parsippany High School (FTC Robotics State Finalist, National STEM Honor Society).</li>
+        <li><strong>Internship — BizFirst AI (May – Aug '25, Remote):</strong> Python FastText word embeddings, <em>iAccumalate</em> app features, and a custom Chromium browser in Java &amp; HTML.</li>
+        <li><strong>C++ Project:</strong> Budget Calculator (May – Jun '23) — tracks and categorizes expenses by period.</li>
+        <li><strong>Skills:</strong> Python, Java, C++, HTML, CSS, R, JavaScript · Git, OpenAI, Gemini, React Native, Ren'Py, Figma, Godot. <em>(Personal phone/email kept private off public GitHub.)</em></li>
+      </ul>
+      <p style="margin:10px 0 0;font-weight:600;"><a href="./resume.html">Open Full Readable Résumé</a> · <a href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/JivExperimenters" target="_blank" rel="noopener">GitHub</a></p>
+    </section>
+
+    <section class="panel" aria-labelledby="b-ai-heading">
+      <h2 id="b-ai-heading">What I Built Myself vs. How AI Helped</h2>
+      <ul>
+        <li><strong>Built &amp; Decided Myself:</strong> Created the Figma prototypes, Ren'Py games, BizFirst AI internship code, GitHub Pages deployments, and real repository/profile links; audited real retailers and resolved peer Issues #4–#6.</li>
+        <li><strong>How AI Helped:</strong> Assisted with structuring the A/B HTML/CSS templates, checking accessibility and mobile rules, and organizing documentation—every link, status label, and project detail was checked and edited by me before publishing.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Jivitesh Duddu · IS117-007 Portfolio (Layout B: Flat Project Gallery) ·
+    <a href="./layout-a.html">Switch to Layout A</a> ·
+    <a href="./build.html">Build A/B Record</a> ·
+    <a href="./resume.html">Résumé Draft</a>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll(".filter-btn");
+    const cards = document.querySelectorAll(".card");
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        cards.forEach((card) => {
+          const match = filter === "all" || card.dataset.cat === filter;
+          card.classList.toggle("hidden", !match);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

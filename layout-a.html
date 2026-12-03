@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layout A — Jivitesh Duddu | Product Design &amp; AI Engineering Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --done-bg: #dcfce7;
+      --done-ink: #166534;
+      --wip-bg: #fef3c7;
+      --wip-ink: #92400e;
+      --radius: 12px;
+      --max: 1040px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--ink);
+      color: #fff;
+      padding: 10px 16px;
+      z-index: 100;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 12px; top: 12px; }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 1.05rem;
+    }
+    .version-pill {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.94rem;
+      padding: 6px 4px;
+    }
+    nav a:hover { color: var(--accent); }
+    .switch-btn {
+      background: var(--ink);
+      color: #fff !important;
+      padding: 8px 14px !important;
+      border-radius: 8px;
+    }
+
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      margin-bottom: 32px;
+    }
+    .eyebrow {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin: 0 0 8px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.7rem, 3.2vw, 2.35rem);
+      line-height: 1.2;
+    }
+    .hero p {
+      margin: 0 0 20px;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn:hover { opacity: 0.92; }
+
+    section { margin-bottom: 40px; }
+    h2 {
+      font-size: 1.45rem;
+      margin: 0 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+    h3 { margin: 0 0 8px; font-size: 1.15rem; }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-right: 6px;
+      margin-bottom: 8px;
+    }
+    .badge-done { background: var(--done-bg); color: var(--done-ink); }
+    .badge-wip { background: var(--wip-bg); color: var(--wip-ink); }
+    .badge-role { background: var(--accent-soft); color: var(--accent); }
+
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 22px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.35fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .case-card.single-col {
+      grid-template-columns: 1fr;
+    }
+    .case-media img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .case-media figcaption {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .case-meta {
+      margin: 12px 0;
+      padding: 12px 14px;
+      background: #f1f5f9;
+      border-radius: 8px;
+      font-size: 0.94rem;
+    }
+    .case-meta p { margin: 4px 0; }
+    .link-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 12px;
+      font-weight: 600;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .mini-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .mini-card img {
+      width: 100%;
+      height: 155px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .hub-table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      font-size: 0.94rem;
+    }
+    th { background: #f1f5f9; font-weight: 700; }
+
+    .ai-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+    }
+    .ai-box ul { margin: 8px 0 0; padding-left: 20px; }
+    .ai-box li { margin-bottom: 8px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 24px 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 760px) {
+      .case-card { grid-template-columns: 1fr; padding: 18px; }
+      .hero { padding: 22px 18px; }
+      table { min-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="./layout-a.html">Jivitesh Duddu <span class="version-pill">Layout A: Case-Study-First</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#case-studies">Case Studies</a>
+        <a href="#supporting-work">More Work</a>
+        <a href="#materials">Résumé &amp; Repos</a>
+        <a href="#ai-process">My Work vs. AI</a>
+        <a href="./build.html">Build A/B Record</a>
+        <a class="switch-btn" href="./layout-b.html">Compare Layout B</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">NJIT BS in Enterprise AI (2029) · Former BizFirst AI Intern</p>
+      <h1 id="hero-title">Product Design &amp; AI Software Engineering Portfolio</h1>
+      <p>
+        I design clear human-AI interaction flows in Figma and build working web prototypes in HTML, CSS, JavaScript, Python, and SQLite. Targeting <strong>NYC/NJ Summer 2027 Product Design</strong> and <strong>AI / Software Engineering internships</strong>.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./resume.html">Read Résumé Draft</a>
+        <a class="btn" href="https://github.com/JivExperimenters" target="_blank" rel="noopener">GitHub (@JivExperimenters)</a>
+        <a class="btn" href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener">LinkedIn Profile</a>
+        <a class="btn" href="./build.html">Build A/B Comparison</a>
+      </div>
+    </section>
+
+    <section id="case-studies" aria-labelledby="cs-heading">
+      <h2 id="cs-heading">Featured Case Studies</h2>
+
+      <!-- Case Study 1: Idea Thinker -->
+      <article class="case-card">
+        <figure class="case-media" style="margin:0;">
+          <img src="./screenshots/idea-thinker.png" alt="Idea Thinker Figma wireframes showing empty, loading, and recovery states" />
+          <figcaption>In-repo Figma wireframe preview (no login required to inspect).</figcaption>
+        </figure>
+        <div>
+          <span class="badge badge-done">Finished Prototype</span>
+          <span class="badge badge-role">Sole Designer</span>
+          <h3>1. Idea Thinker — Guided AI Ideation (Figma)</h3>
+          <p>
+            <strong>Problem:</strong> Blank AI chat prompts create dead ends when suggestions feel generic. In a peer walkthrough of <em>Guided Thinking (MCQ Mode)</em>, a weak answer forced a full reset back to the home screen.
+          </p>
+          <div class="case-meta">
+            <p><strong>Design Decision:</strong> Modeled 3 explicit UI states—<strong>Empty</strong> (3 starter chips), <strong>Loading</strong> (<em>"Mapping 3 angles..."</em>), and <strong>Recovery</strong> (an inline <em>"Refine 1 Step Back / Switch to Movie Twist"</em> bar).</p>
+            <p><strong>Status:</strong> Wireframes and recovery spec are <strong>finished</strong>; 5-peer usability check is <strong>planned</strong>.</p>
+          </div>
+          <div class="link-row">
+            <a href="https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1" target="_blank" rel="noopener">Open Public Figma File</a>
+            <a href="./work.html">Full Work Notes</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 2: IS117 T-Shirt Store -->
+      <article class="case-card single-col">
+        <div>
+          <span class="badge badge-done">Finished Research &amp; Demo</span>
+          <span class="badge badge-role">Sole Developer &amp; Researcher</span>
+          <h3>2. IS117 Individual T-Shirt Store — Honest Checkout &amp; Persistence</h3>
+          <p>
+            <strong>Problem:</strong> Auditing 3 real apparel retailers across 12 buying stages (<code>E01–E12</code>) uncovered hidden shipping thresholds and preselected <code>$0.49</code> protection fees that break buyer trust at checkout.
+          </p>
+          <div class="case-meta">
+            <p><strong>What I Built:</strong> A restrained Modernist storefront plan and live GitHub Pages demo using <strong>JavaScript <code>localStorage</code></strong> to save demo orders and reload the exact order reference and total after refresh, alongside a local <strong>SQLite (<code>run → save → reopen</code>)</strong> checkout prototype with per-size pricing (<code>S–3XL</code>) and zero prechecked fees.</p>
+            <p><strong>Status:</strong> Competitive research, VitePress docs site, and browser-storage demo checkout are <strong>finished</strong>; final A/B storefront refinements are <strong>in progress</strong>.</p>
+          </div>
+          <div class="link-row">
+            <a href="https://jivexperimenters.github.io/T-Shirt/" target="_blank" rel="noopener">Open Live T-Shirt Site</a>
+            <a href="https://github.com/JivExperimenters/T-Shirt" target="_blank" rel="noopener">View T-Shirt Repository</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 3: IS117 Group Business -->
+      <article class="case-card single-col">
+        <div>
+          <span class="badge badge-wip">In Progress (Research Finished, Calculator Planned)</span>
+          <span class="badge badge-role">Co-Developer &amp; Architecture (2-Person Team)</span>
+          <h3>3. ClubThread Quotes — Campus Club Merch Quote Assistant (Group Project)</h3>
+          <p>
+            <strong>Problem:</strong> Campus club treasurers requesting 15–100 custom event shirts face opaque ink-color surcharges, <code>2XL+</code> upcharges, and unclear 2-week production deadlines across Custom Ink, Bonfire, and Printful.
+          </p>
+          <div class="case-meta">
+            <p><strong>My Personal Part (separate from teammate Minh Nguyen <code>@mnguyenht</code>):</strong> Created the shared <code>JivExperimenters/group-business</code> repository, configured VitePress and GitHub Pages deployment, audited <strong>Custom Ink</strong> and <strong>Printful</strong> bulk pricing/turnaround rules, and designed the quote-persistence architecture adapted from my T-Shirt project.</p>
+            <p><strong>Finished vs. Planned:</strong> <strong>Finished:</strong> Competitive pricing audit, 4-field quote specification, persona hypotheses, and live VitePress documentation site. <strong>Planned / In Progress:</strong> Interactive 4-field demo quote calculator, itemized <code>DEMO ESTIMATE</code> receipt view, and shop request queue.</p>
+          </div>
+          <div class="link-row">
+            <a href="https://jivexperimenters.github.io/group-business/" target="_blank" rel="noopener">Open Current Group Site</a>
+            <a href="https://github.com/JivExperimenters/group-business" target="_blank" rel="noopener">View Group Repository</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="supporting-work" aria-labelledby="more-heading">
+      <h2 id="more-heading">Supporting Web Apps, Wireframes &amp; Games (No Login Required)</h2>
+      <div class="grid-3">
+        <article class="mini-card">
+          <img src="./screenshots/offline-tv.png" alt="Offline TV 10-screen media hub Figma wireframes" />
+          <h3>Offline TV (Figma)</h3>
+          <p>10-screen media hub navigation hierarchy covering Home, Movies, Education, Music, and Games.</p>
+          <a href="https://www.figma.com/design/1dhaIImEsfI7EQQCd9t8kF/OFFLINE-TV?node-id=0-1&p=f&t=QdVnJVRqyrqCE2mm-0" target="_blank" rel="noopener">Open Public Figma</a>
+        </article>
+        <article class="mini-card">
+          <img src="./screenshots/the-reckoner.png" alt="The Reckoner deployed web app preview" />
+          <h3>Public Deployed Web Apps</h3>
+          <p>Live browser builds with zero sign-in walls: The Reckoner, Only Winners Play, and Momentum Lab.</p>
+          <p style="margin-bottom:0;">
+            <a href="https://reckoner-son-of-soil.base44.app/" target="_blank" rel="noopener">The Reckoner</a> ·
+            <a href="https://only-winners-play.base44.app" target="_blank" rel="noopener">Only Winners Play</a> ·
+            <a href="https://momentumlab1.netlify.app/" target="_blank" rel="noopener">Momentum Lab</a>
+          </p>
+        </article>
+        <article class="mini-card">
+          <img src="./screenshots/save-the-apple.png" alt="Save the Apple visual novel gameplay screenshot" />
+          <h3>6 Indie Games (Ren'Py / itch.io)</h3>
+          <p>Branching dialogue and variable-tracked interactive builds including <em>Birds View</em> and <em>Save the Apple</em>.</p>
+          <a href="https://jiviteshdjollygamers.itch.io/" target="_blank" rel="noopener">Play on itch.io</a>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="resume-draft" aria-labelledby="res-heading">
+      <h2 id="res-heading">Résumé Draft Snapshot</h2>
+      <div class="case-card single-col" style="margin-bottom:0;">
+        <div>
+          <p style="margin-top:0;"><strong>Education:</strong> New Jersey Institute of Technology (NJIT) — BS in Enterprise AI (Sep '25 – May '29) · Coursework: CS 100, CS 113, CS 114, IT 310, IS 117 · Clubs: IGDA, ACM, SIGCHI.</p>
+          <p><strong>Internship — BizFirst AI (Software Developer Intern, Remote · May '25 – Aug '25):</strong> Built a Python FastText word embeddings project, contributed to the <em>iAccumalate</em> app, and built a custom Chromium browser in Java &amp; HTML.</p>
+          <p><strong>Additional Software Build:</strong> <strong>Budget Calculator (C++, May – Jun '23)</strong> — tracks, categorizes, and analyzes user spending patterns per period.</p>
+          <p><strong>Technical Skills:</strong> <strong>Languages:</strong> Python, Java, C++, HTML, CSS, R, JavaScript · <strong>Tools:</strong> Git, OpenAI, Gemini, React Native, Ren'Py, Figma, Godot, MS Office Suite.</p>
+          <p style="font-size:0.88rem;color:var(--muted);margin-bottom:10px;"><em>Privacy note: Personal phone and email are kept off public GitHub; contact via LinkedIn.</em></p>
+          <div class="link-row" style="margin-top:0;">
+            <a href="./resume.html">Open Full Readable Résumé</a>
+            <a href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener">LinkedIn Profile</a>
+            <a href="https://github.com/JivExperimenters" target="_blank" rel="noopener">GitHub Profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="materials" aria-labelledby="mat-heading">
+      <h2 id="mat-heading">Professional Materials &amp; All 3 IS117 Repositories</h2>
+      <div class="hub-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Status</th>
+              <th>Direct Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Readable Résumé Draft</strong> (NJIT Enterprise AI, BizFirst AI Internship, Python/Java/Figma/SQLite)</td>
+              <td><span class="badge badge-done">Draft Live</span></td>
+              <td><a href="./resume.html">Open Résumé Page</a></td>
+            </tr>
+            <tr>
+              <td><strong>GitHub Profile</strong> (<code>@JivExperimenters</code>)</td>
+              <td><span class="badge badge-done">Live</span></td>
+              <td><a href="https://github.com/JivExperimenters" target="_blank" rel="noopener">https://github.com/JivExperimenters</a></td>
+            </tr>
+            <tr>
+              <td><strong>LinkedIn Profile</strong> (Jivitesh Duddu)</td>
+              <td><span class="badge badge-done">Live</span></td>
+              <td><a href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener">linkedin.com/in/jivitesh-duddu-4001b0320</a></td>
+            </tr>
+            <tr>
+              <td><strong>IS117 T-Shirt Store Repo</strong></td>
+              <td><span class="badge badge-done">Live</span></td>
+              <td><a href="https://github.com/JivExperimenters/T-Shirt" target="_blank" rel="noopener">JivExperimenters/T-Shirt</a> (<a href="https://jivexperimenters.github.io/T-Shirt/" target="_blank" rel="noopener">Site</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>IS117 Group Business Repo</strong> (<em>ClubThread Quotes</em>)</td>
+              <td><span class="badge badge-wip">In Progress</span></td>
+              <td><a href="https://github.com/JivExperimenters/group-business" target="_blank" rel="noopener">JivExperimenters/group-business</a> (<a href="https://jivexperimenters.github.io/group-business/" target="_blank" rel="noopener">Site</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>IS117 Portfolio Repo</strong> (This Site + Build A/B)</td>
+              <td><span class="badge badge-done">Live</span></td>
+              <td><a href="https://github.com/JivExperimenters/Jivitesh-Portifolio" target="_blank" rel="noopener">JivExperimenters/Jivitesh-Portifolio</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ai-process" aria-labelledby="ai-heading">
+      <h2 id="ai-heading">What I Built Myself vs. How AI Helped</h2>
+      <div class="ai-box">
+        <ul>
+          <li><strong>Built &amp; Decided Myself:</strong> Designed the <em>Idea Thinker</em> and <em>Offline TV</em> Figma wireframes, coded my BizFirst AI internship and Ren'Py game projects, chose my NYC/NJ internship targets, verified every public URL in incognito mode (resolving peer Issue #4's login wall), managed GitHub Actions deployments, and selected which layout structure fits my reviewers.</li>
+          <li><strong>How AI Helped (and How I Checked It):</strong> Used an AI assistant to review my career research one decision at a time, draft responsive HTML/CSS structure for Layout A and Layout B, and check Markdown/VitePress links. I reviewed every suggestion before committing, replaced guessed links with my real LinkedIn and repository URLs, and kept unrun checks clearly labeled as <em>Planned</em> rather than claimed results.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>Jivitesh Duddu · IS117-007 Portfolio (Layout A: Case-Study-First)</span>
+      <span>
+        <a href="./layout-b.html">Switch to Layout B</a> ·
+        <a href="./build.html">Build A/B Record</a> ·
+        <a href="./index.html">Docs Home</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

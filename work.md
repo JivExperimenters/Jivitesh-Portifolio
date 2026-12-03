@@ -22,11 +22,13 @@ These projects are examples of what I have made so far. Following peer feedback 
 
 * **[The Reckoner: Son of the Soil (Base44)](https://reckoner-son-of-soil.base44.app/)** · **[Only Winners Play (Base44)](https://only-winners-play.base44.app)** · **[Momentum Lab (Netlify)](https://momentumlab1.netlify.app/)**
 
-![The Reckoner Web App](/screenshots/the-reckoner.png) ![Only Winners Play Web App](/screenshots/only-winners.png)
+![The Reckoner Deployed App](/screenshots/the-reckoner.png)
+
+![Only Winners Play Deployed App](/screenshots/only-winners.png)
 
 All three open directly in any browser without a login wall. *(Archived experiment: [AppAssemblers Screenshot](/screenshots/app-assemblers.png) — kept as an in-repo image because its Lovable workspace requires sign-in).*
 
 ## 4. Indie Games (`itch.io`) & Course Repositories
 
-* **[6 Playable Games on itch.io](https://jiviteshdjollygamers.itch.io/)** (*Birds View, Save the Apple, Systematic Arcs, Withers in Rage Flower, Decide His Biopic, Surreal Times*) — ![Save the Apple](/screenshots/save-the-apple.png)
+* **[6 Playable Games on itch.io](https://jiviteshdjollygamers.itch.io/)** (*Birds View, Save the Apple, Systematic Arcs, Withers in Rage Flower, Decide His Biopic, Surreal Times*) — ![Save the Apple Gameplay Screenshot](/screenshots/save-the-apple.png)
 * **[IS117 Individual T-Shirt Store](https://github.com/JivExperimenters/T-Shirt)** ([Live Site](https://jivexperimenters.github.io/T-Shirt/)) & **[IS117 Group Business: ClubThread Quotes](https://github.com/JivExperimenters/group-business)** ([Live Site](https://jivexperimenters.github.io/group-business/)).
