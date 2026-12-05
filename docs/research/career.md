@@ -1,6 +1,6 @@
 # Career research: why I am exploring AI product interaction
 
-**IS117-007 · Sources checked November 10, 2026**
+**IS117-007 · Sources checked November 5–14, 2026; research record reconciled December 4, 2026**
 
 This page records how I moved from employer descriptions to a portfolio direction. It is not a job-market forecast, application statement, or copy of my private Canvas reflection. The question, evidence, assumptions, alternatives, and planned check are visible so a reviewer can trace the reasoning.
 
@@ -45,14 +45,16 @@ I chose this question because I already spend time on mobile interface flows, in
 
 ## Original employer descriptions
 
-I reopened both original employer pages on **November 10, 2026**. The access date is when I checked the page, not its posting date.
+I reopened the original employer pages and checked the local opportunity pages during **November 5–14, 2026**. The access date is when I checked the page, not its posting or closing date.
 
 | Ref. and source | What I observed on the employer page | Timing and status |
 |---|---|---|
 | **J01 — [TikTok Careers: AI Product Designer Graduate (TikTok-Design), 2027 Start](https://lifeattiktok.com/search/7667794209077152053?spread=XKM9ZXE)** | The posting is in San Jose and names design of AI products from concept to launch, user/business logic mapping, trustworthy user-centered experiences, Product and Engineering collaboration, and use of tools such as ChatGPT, Claude, and Cursor. Its minimum qualifications include a completing or recently completed related bachelor’s or master’s degree, interaction/UI skills, Figma, and familiarity with iOS/Android guidelines. | The page says applications are reviewed on a rolling basis and displayed an application link when checked. It does not state a calendar closing date. A visible link does not guarantee that the role remains open or that I meet every condition. |
 | **J02 — [Apple Jobs: Forward Deployed Engineer, Role 200668208-0836](https://jobs.apple.com/en-us/details/200668208-0836/forward-deployed-engineer)** | The posting lists Cupertino, California, 40 weekly hours, and an October 13, 2026 post date. It describes translating Sales workflow problems into engineering specifications, building prototypes and reusable platform features, operationalizing AI/data workflows, integrating APIs, and communicating needs across teams. The stated minimum includes 12+ years in a related technical role and a relevant degree or equivalent experience. | No closing date was stated on the page I checked. “Submit Resume” appeared, but I could not confirm application availability. An earlier note said November 2; I could not verify that date on the current employer page, so I treat status as unverified. |
+| **J03 — [Notion New York Product Design internship](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9)** | A local New York City-area entry route for a product-design internship. The canonical page should be used for the exact duties, eligibility, location, and schedule. | I recorded this as open/active when checked November 12–14, 2026. The local research record states a deadline was not published, so this is marked **deadline not stated**. Availability was not re-confirmed on December 4, 2026. |
+| **J04 — [New York Times New York Product Design internship](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4748241005)** | A second local New York City-area entry route for a product-design internship. The canonical page should be used for exact duties, eligibility, location, and schedule. | I recorded this as open/active when checked November 12–14, 2026. The local research record states a deadline was not published, so this is marked **deadline not stated**. Availability was not re-confirmed on December 4, 2026. |
 
-These are two selected postings, not a representative sample of all product-design or engineering work. I use the Apple role as a contrast in responsibilities and career stage, not as evidence of an immediate entry path.
+These are four selected postings, not a representative sample of all product-design or engineering work. I use the Apple role as a contrast in responsibilities and career stage, and the Notion and New York Times postings as local entry routes, not as evidence that any application would be successful.
 
 ## What the roles ask for—and how I read them
 
@@ -91,7 +93,7 @@ These are two selected postings, not a representative sample of all product-desi
 
 | Existing artifact | What it shows from my perspective | What it does not yet show |
 |---|---|---|
-| [Idea Thinker — Figma](https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1) | My current guided ideation concept: Guided Thinking, Movie Twist, and word-game modes. It is the closest starting point for the direction I am exploring. | A validated audience need, complete empty/loading/error states, reusable component tokens, a working AI service, or documented peer testing. |
+| [Idea Thinker — Figma](https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1) | My current guided ideation concept: Guided Thinking, Movie Twist, and word-game modes. It is the closest starting point for the direction I am exploring. | A validated audience need, complete empty/loading/error states, reusable component tokens, or a working AI service. Portfolio-level page review feedback is documented below; it is separate from participant usability testing of this Figma flow. |
 | [Offline TV — Figma](https://www.figma.com/design/1dhaIImEsfI7EQQCd9t8kF/OFFLINE-TV?node-id=0-1&p=f&t=QdVnJVRqyrqCE2mm-0) | A multi-screen media interface that lets me show navigation and category organization. | Proof that I have built a mobile design system or tested navigation with users. |
 | [AppAssemblers](https://app-assemblers.lovable.app/chat/3024b72a-955d-43df-a1ad-d493237cf2c7) and [interactive projects](https://jiviteshdjollygamers.itch.io/) | Examples from my broader creative/prototyping work that I can connect to interactive states and building a shareable artifact. | A reliable AI flow, production engineering experience, or evidence that these concepts solve a researched user problem. |
 | [IS117 T-shirt research](https://github.com/JivExperimenters/T-Shirt) | Practice separating observations from interpretations and linking research to design implications. | Research about Idea Thinker’s audience; a different project and question cannot validate this one. |
@@ -121,10 +123,14 @@ The scope is deliberately staged: establish the problem and interaction before a
 
 ## Peer review and record of decisions
 
-No portfolio peer-feedback issue, reviewer retry, or resolved review is recorded yet. I still need to request a classmate review. The current research round asks for 3–5 constructive issues per classmate, per project; if I cannot get feedback, I will document the request and contact the instructor promptly. I will keep the research issue, my decision, the linked change, the check I actually ran, and reviewer retry together before resolving an accepted issue.
+**Portfolio page review — Issue [#22](https://github.com/JivExperimenters/Jivitesh-Portifolio/issues/22), created December 3, 2026.** A classmate reviewer (@mnguyenht) identified too much text before the work, an unclear role direction, and a planning-page appearance. The recorded decision was **implement**: replace the VitePress presentation with two static layouts, lead with work, and make the role direction clearer. The implementation is linked to PR [#23](https://github.com/JivExperimenters/Jivitesh-Portifolio/pull/23), merged December 3, and is recorded in the [Build A/B results](https://jivexperimenters.github.io/Jivitesh-Portifolio/build.html).
 
-When feedback arrives, I will classify my response as **implement, investigate, defer, or decline** and explain why. Unfinished work stays open with a next action. I will not report planned usability checks as completed.
+**Other peer-review evidence — Issues [#4](https://github.com/JivExperimenters/Jivitesh-Portifolio/issues/4), [#5](https://github.com/JivExperimenters/Jivitesh-Portifolio/issues/5), and [#6](https://github.com/JivExperimenters/Jivitesh-Portifolio/issues/6), November 11–12, 2026.** These reviews resulted in public project screenshots, local NYC role links, and removal of outdated README text. They are implementation decisions, not claims that a full usability walkthrough or reviewer retry was completed.
+
+**Retry status:** Issue #22 asks the reviewer to check the new implementation, but the issue is closed and no comment from the reviewer confirming a retry is recorded in the repository. I therefore mark a reviewer retry as **not yet verified**, not completed. Future work should keep the issue open or add a dated retry comment if the reviewer repeats the task.
+
+**Response method:** I classify peer feedback as **implement, investigate, defer, or decline**, with a reason. Implemented changes are linked to the issue and pull request; uncertain or unfinished work stays open or is explicitly marked as future work. I do not report planned usability checks as completed.
 
 ## AI assistance and responsibility
 
-An AI assistant helped me organize the supplied career notes, compare posting language, and draft questions for the portfolio check. I reopened the original employer pages on November 10, 2026 and checked the role details and deadline wording against them. I could not verify the older Apple closing-date note on the live page, so I have marked availability unverified. My audience interpretation, career direction, and proposed feature are my own conclusions to evaluate; none is a result of user research. I am responsible for the final claims and decisions.
+An AI assistant helped me organize the supplied career notes, compare posting language, and draft questions for the portfolio check. I checked the role details and deadline wording against the employer pages during November 5–14, 2026. I could not verify the older Apple closing-date note on the live page, and I did not re-confirm the Notion or New York Times postings on December 4, 2026, so their availability is marked uncertain. The decision log distinguishes page-review evidence from the separate, not-yet-run participant usability check. My audience interpretation, career direction, and proposed feature are my own conclusions to evaluate; they are not results of participant research. I am responsible for the final claims and decisions.
