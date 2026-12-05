@@ -1,24 +1,35 @@
-# Portfolio Build
+# Portfolio Build A/B Record
 
-The portfolio is published as plain HTML and CSS. It has no JavaScript, framework, or build step.
+This is the canonical source record for the two currently published static HTML/CSS layouts. The live results page is [`site/build.html`](site/build.html); the retired VitePress-era [`build.md`](build.md) is kept as a pointer here so older repository links remain useful.
 
-## Pages
+## Current build and links
 
-- **Home:** `site/index.html`
-- **Build A · Proof First:** `site/build-a.html`
-- **Build B · Work Index:** `site/build-b.html`
-- **Project case studies:** `site/idea-thinker.html`, `site/comfycloth.html`, `site/clubthread.html`
-- **Résumé and career direction:** `site/resume.html`, `site/research.html`
+- [Portfolio home](https://jivexperimenters.github.io/Jivitesh-Portifolio/)
+- [Build A · Proof First](https://jivexperimenters.github.io/Jivitesh-Portifolio/build-a.html) — case-study-first
+- [Build B · Work Index](https://jivexperimenters.github.io/Jivitesh-Portifolio/build-b.html) — project gallery
+- [Published Build A/B results](https://jivexperimenters.github.io/Jivitesh-Portifolio/build.html)
+- [Portfolio source repository](https://github.com/JivExperimenters/Jivitesh-Portifolio)
 
-Both layouts link to the same projects and evidence. Build A gives context and case-study details; Build B prioritizes scanning the work gallery.
+The GitHub Actions workflow publishes `site/` directly to GitHub Pages. Preview locally with `python -m http.server 8000 --directory site`.
 
-## Publishing
+## Same task outcomes in both layouts
 
-GitHub Actions uploads `site/` directly to GitHub Pages. To preview locally, run `python -m http.server 8000 --directory site`.
+These are direct page-content and link-destination checks, not uncoached classmate usability results.
 
-## Checks
+| Task | Build A · Proof First | Build B · Work Index | Observed outcome |
+| --- | --- | --- | --- |
+| Find the projects | ComfyCloth and ClubThread have dedicated case-study entries. | Both projects appear as cards in the work gallery. | The project pages [`comfycloth.html`](site/comfycloth.html) and [`clubthread.html`](site/clubthread.html) are published and returned HTTP 200. |
+| Find my contribution | The ClubThread entry describes my repository/Pages setup, research, architecture, and quality-check work. | The ClubThread card links to the same contribution case study. | The case study labels my contribution separately from work that remains planned. |
+| Open the résumé | Résumé is linked in the main navigation. | Résumé is linked in the main navigation and the gallery end section. | [`resume.html`](site/resume.html) is published and returned HTTP 200. |
+| Open professional profiles | GitHub and LinkedIn are linked in the main navigation and footer. | GitHub and LinkedIn are linked in the main navigation and footer. | GitHub returned HTTP 200. LinkedIn is linked in both layouts; the scripted request returned HTTP 999, so its availability could not be independently confirmed by this check. |
+| Open project/source code | The ComfyCloth and ClubThread case studies link to their repositories; the navigation now links directly to this portfolio repository. | The project cards link to their repositories; the navigation now links directly to this portfolio repository. | T-Shirt, Group Business, and portfolio GitHub repository URLs returned HTTP 200. |
 
-- Confirmed all eight HTML pages reference existing local pages, styles, and assets.
-- Served the site locally; the home page, both portfolio versions, three case studies, résumé, research page, stylesheet, and project previews all returned HTTP 200.
-- No JavaScript or TSX source is required.
-- No classmate walkthrough has been run, and no preferred layout is claimed.
+Both deployed layouts and the résumé, ComfyCloth, and ClubThread pages returned HTTP 200 during the published-site check. Existing project and profile links are visible in both layouts; the GitHub destinations above were also checked directly.
+
+## Selected version
+
+**Build A · Proof First** is my current choice. Its case-study-first presentation puts project context and my specific contribution next to the work, while Build B remains useful for quickly scanning the complete gallery. This is my content/design choice, not a claim that a classmate preferred it.
+
+## Scope of the checks
+
+I inspected the same five tasks in both layouts and checked the published page and repository destinations listed above. No classmate walkthrough is claimed. The portfolio itself is static HTML/CSS; there is no JavaScript framework or build step.
