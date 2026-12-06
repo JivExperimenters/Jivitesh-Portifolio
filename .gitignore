@@ -1,5 +1,6 @@
 node_modules/
 dist/
+site-build/
 docs/.vitepress/cache/
 docs/.vitepress/dist/
 .DS_Store

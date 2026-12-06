@@ -1,6 +1,6 @@
 # Jivitesh Duddu — Portfolio
 
-A static portfolio made from editable HTML and CSS. No React, TSX, JavaScript, framework, or build step is required.
+A static portfolio deployed to GitHub Pages. Build A uses React and TypeScript; Build B and the supporting pages remain HTML and CSS.
 
 ## Two portfolio versions
 
@@ -13,22 +13,28 @@ The [Build A/B results](https://jivexperimenters.github.io/Jivitesh-Portifolio/b
 
 ## Edit and preview
 
-Edit the HTML files in `site/`; shared colors, layout, and responsive styles are in `site/styles.css`. Images are in `site/projects/`.
+Edit Build A in `src/build-a/main.tsx`; its page shell is `site/build-a.html`. Build B and the supporting pages are in `site/`. Shared colors, layout, and responsive styles are in `site/styles.css`, and images are in `site/projects/`.
 
-To preview locally with Python:
+Install the dependencies and start the Vite development server:
 
-```sh
-python -m http.server 8000 --directory site
+```bash
+npm ci
+npm run dev
 ```
 
-Then open `http://localhost:8000`. Or open `site/index.html` directly in a browser.
+Open the local URL printed by Vite. To type-check and create the static deployment output:
 
-GitHub Actions publishes the contents of `site/` to GitHub Pages when it changes on `main`.
+```bash
+npm run typecheck
+npm run build
+```
+
+The build copies the other static pages and bundles Build A into `site-build/`. GitHub Actions deploys that output when the site, Build A source, or build configuration changes on `main`.
 
 ## Files
 
 - `site/index.html` — home page
-- `site/build-a.html` — case-study-first portfolio
+- `site/build-a.html`, `src/build-a/main.tsx` — React/TypeScript case-study-first portfolio
 - `site/build-b.html` — project gallery
 - `site/build.html` — published Build A/B results and version choice
 - `site/idea-thinker.html`, `site/comfycloth.html`, `site/clubthread.html` — project case studies
