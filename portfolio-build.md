@@ -1,6 +1,6 @@
 # Portfolio Build A/B Record
 
-This is the canonical source record for the two currently published static HTML/CSS layouts. The live results page is [`site/build.html`](site/build.html); the retired VitePress-era [`build.md`](build.md) is kept as a pointer here so older repository links remain useful.
+This is the canonical source record for the two published portfolio layouts. Build A uses React and TypeScript; Build B and supporting pages remain static HTML/CSS. The live results page is [`site/build.html`](site/build.html); the retired VitePress-era [`build.md`](build.md) is kept as a pointer here so older repository links remain useful.
 
 ## Current build and links
 
@@ -10,7 +10,7 @@ This is the canonical source record for the two currently published static HTML/
 - [Published Build A/B results](https://jivexperimenters.github.io/Jivitesh-Portifolio/build.html)
 - [Portfolio source repository](https://github.com/JivExperimenters/Jivitesh-Portifolio)
 
-The GitHub Actions workflow publishes `site/` directly to GitHub Pages. Preview locally with `python -m http.server 8000 --directory site`.
+The GitHub Actions workflow installs dependencies, type-checks Build A, builds the React page, and publishes the assembled `site-build/` directory to GitHub Pages. Preview and validate locally with `npm ci`, `npm run dev`, `npm run typecheck`, and `npm run build`.
 
 ## Same task outcomes in both layouts
 
