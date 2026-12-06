@@ -207,6 +207,24 @@ img {
   line-height: 1.8;
 }
 
+.hero-target {
+  max-width: 680px;
+  margin: 12px 0 0;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.65;
+}
+
+.project-impact {
+  border-left: 2px solid var(--accent);
+  padding-left: 10px;
+}
+
+.project-impact strong {
+  color: var(--ink);
+}
+
 .button-row {
   display: flex;
   flex-wrap: wrap;
@@ -1051,6 +1069,19 @@ img {
   text-decoration: none;
 }
 
+.resume-project-links {
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.resume-project-status {
+  color: var(--muted);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
 .resume-project a.button:hover {
   border-color: var(--accent);
   color: var(--accent);
@@ -1168,8 +1199,8 @@ img {
 
 .case-study .detail-row p,
 .case-study .detail-row ul {
-  font-size: 15px;
-  line-height: 1.75;
+  font-size: 1.05rem;
+  line-height: 1.65;
 }
 
 @media (max-width: 760px) {

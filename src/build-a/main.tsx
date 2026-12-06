@@ -94,6 +94,10 @@ function App() {
           deployed prototypes and games, I focus on clear interactions and
           useful next steps.
         </p>
+        <p className="hero-target">
+          Targeting NYC/NJ Summer 2027 Product Design &amp; AI / Software
+          Engineering Internships
+        </p>
         <a className="button button-outline hero-inline-link" href="#level-select">
           Choose a level <span aria-hidden="true">↓</span>
         </a>
@@ -132,10 +136,34 @@ function App() {
                 word-game flows. Empty, loading, and recovery states—and peer
                 testing—are planned, not complete.
               </p>
+              <p className="project-impact">
+                <strong>Impact:</strong> I translated a peer-observed dead-end
+                reset into a three-state AI recovery specification in the Figma
+                flow; effectiveness remains unvalidated, and no live AI service
+                is connected.
+              </p>
             </div>
-            <a className="button button-primary" href="idea-thinker.html">
-              Read the case study <span aria-hidden="true">↗</span>
-            </a>
+            <div className="button-row proof-actions">
+              <a className="button button-primary" href="idea-thinker.html">
+                Read the case study <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                className="button button-outline"
+                href="https://www.figma.com/design/7pKC9IzbJfw51wonL2CNi1/IDEA-THINKER?t=N3qugy3usVNQrT7o-1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open Figma <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                className="button button-outline"
+                href="https://github.com/JivExperimenters/Jivitesh-Portifolio"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Portfolio Repo <span aria-hidden="true">↗</span>
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -167,6 +195,12 @@ function App() {
                 pricing and demo-order totals easier to inspect, then checked
                 prices, totals, invalid entries, and saved history after reload
                 in both.
+              </p>
+              <p className="project-impact">
+                <strong>Impact:</strong> I excluded the preselected $0.49
+                protection fee from the demo checkout and added localStorage
+                order persistence, then verified prices, totals, invalid
+                entries, and saved history after reload in both storefronts.
               </p>
               <p className="small-note">
                 Classroom demo only; no live retail or payment service.
@@ -233,6 +267,11 @@ function App() {
                 publish research on supplier pricing and turnaround. Our audit,
                 four-field quote specification, and persona hypotheses are
                 available to review; the estimator remains planned.
+              </p>
+              <p className="project-impact">
+                <strong>Impact:</strong> I helped map the team’s comparison of
+                three bulk-shirt printers into a four-field quote specification
+                and published research site; the estimator is still In Progress.
               </p>
               <p className="planned-note">
                 <strong>Still planned:</strong> quote estimator, itemized demo
