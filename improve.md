@@ -35,4 +35,4 @@
 
 * **Links & Dates Verified:** Verified all internal links (`build-a.html`, `build-b.html`, `resume.html`, `idea-thinker.html`, `comfycloth.html`, `clubthread.html`, `research.html`), external profiles (`github.com/JivExperimenters`, `linkedin.com/in/jivitesh-duddu-4001b0320/`), all 3 code repositories (`T-Shirt`, `group-business`, `Jivitesh-Portifolio`), and résumé dates (BizFirst AI `May–Aug 2025`, NJIT `2025–2029`, Parsippany HS `2021–2025`).
 * **Group Project Status:** *ClubThread Quotes* remains clearly labeled **In Progress** (`site/build-a.html`, `site/build-b.html`, `site/resume.html`).
-* **Classmate Retry (`@mnguyenht` on Issue #22):** Retry requested on [Issue #22](https://github.com/JivExperimenters/Jivitesh-Portifolio/issues/22) — *(paste Minh's retry confirmation here once he replies, or note that you are awaiting his retry and notified Professor Williams).*
+* **Classmate Retry (`@mnguyenht` on Issue #22):** Minh retried `build-a.html` after the fixes and confirmed: *"Links works fine to me, and the changes are very much welcomed. LTGM"* ([Issue #22](https://github.com/JivExperimenters/Jivitesh-Portifolio/issues/22)).
