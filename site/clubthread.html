@@ -1,35 +1,85 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="ClubThread Quotes: a shared project for helping campus clubs request custom shirt quotes.">
-    <title>ClubThread Quotes — Jivitesh Duddu</title>
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body class="theme-a theme-document case-study">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <a class="brand" href="index.html"><span class="brand-mark">JD</span> Jivitesh Duddu</a>
-      <nav aria-label="Main navigation"><a href="build-a.html">Build A</a><a href="build-b.html">Build B</a><a href="resume.html">Résumé</a><a href="https://github.com/JivExperimenters" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></nav>
-    </header>
-    <main id="main" class="document">
-      <a class="back-link" href="build-a.html">← Back to Build A</a>
-      <header class="document-heading">
-        <p class="eyebrow">Shared project · In progress · Course project</p>
-        <h1>ClubThread Quotes</h1>
-        <p>A team research project exploring how campus clubs can understand custom-shirt quote factors before contacting a supplier.</p>
-        <div class="button-row">
-          <a class="button button-primary" href="https://jivexperimenters.github.io/group-business/" target="_blank" rel="noopener noreferrer">Open research site ↗</a>
-          <a class="button button-outline" href="https://github.com/JivExperimenters/group-business" target="_blank" rel="noopener noreferrer">View repository ↗</a>
-        </div>
-      </header>
-      <section class="detail-row"><h2>The challenge</h2><p>The working scenario is a campus club planning a bulk shirt order and needing to understand what affects a supplier estimate, such as print choices, size surcharges, and turnaround. This is a research hypothesis, not a need validated through club-member interviews.</p></section>
-      <section class="detail-row"><h2>My contribution</h2><p>Working with a teammate, I set up the shared repository and Pages site, researched Custom Ink and Printful bulk pricing and turnaround, contributed to the quote architecture, adapted persistence patterns from my individual T-shirt project, and worked on quality checks.</p></section>
-      <section class="detail-row"><h2>Outcome so far</h2><p>The team has a published research site, supplier audit, four-field quote specification, and persona hypotheses that make the project direction reviewable. My contribution is the repository and deployment setup, research, and architecture work—not the unbuilt estimator.</p></section>
-      <section class="detail-row"><h2>Next / scope</h2><p>The quote estimator, itemized demo estimate, saved request queue, and peer check are planned, not implemented or validated. Example prices are for classroom demonstration, not live merchant quotes.</p></section>
-      <div class="next-pages"><a href="comfycloth.html">← Previous: ComfyCloth 404</a><a href="build-b.html">Browse the project gallery ↗</a></div>
-    </main>
-    <footer class="site-footer"><span>Jivitesh Duddu · New Jersey</span><nav aria-label="More portfolio information"><a href="research.html">Career direction</a><a href="https://github.com/JivExperimenters" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></nav></footer>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClubThread Quotes (Group Business) Case Study — Jivitesh Duddu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="build-a.html">Jivitesh Duddu</a>
+    <nav aria-label="Main navigation">
+      <a href="build-a.html">Build A</a>
+      <a href="build-b.html">Build B</a>
+      <a href="resume.html">Résumé</a>
+      <a href="build.html">Portfolio Article</a>
+      <a href="https://github.com/JivExperimenters/Jivitesh-Portifolio" target="_blank" rel="noopener noreferrer">Portfolio Repo ↗</a>
+      <a href="https://github.com/JivExperimenters" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">IS117-007 · Group Business Case Study (2-Person Team: @JivExperimenters &amp; @mnguyenht)</p>
+      <h1>ClubThread Quotes — Campus Club Merch Estimator &amp; Shop Queue</h1>
+      <p>
+        <strong>Customer &amp; Goal:</strong> Built for <strong>Devon (21, campus club treasurer)</strong>,
+        who needs to price ~40 custom event shirts quickly without hidden screen-setup fees, check
+        whether the event date meets a 2-week turnaround window, and save a demo estimate for a club
+        funding request (with <strong>Elena</strong>, local print shop coordinator, viewing requests in Shop).
+      </p>
+      <p>
+        <strong>Why We Chose Version B Over Version A:</strong> Both Minh and I chose
+        <strong>Version B (Date First, Three Steps)</strong> over <strong>Version A (Estimate Beside
+        the Form)</strong> because stepping through focused tabs feels more realistic as a shopping
+        flow and keeps mobile screens uncluttered, whereas Version A puts too much on one page.
+      </p>
+      <p>
+        <a href="https://jivexperimenters.github.io/group-business/app/b.html" target="_blank" rel="noopener noreferrer"><strong>Try Version B (Chosen) ↗</strong></a> ·
+        <a href="https://jivexperimenters.github.io/group-business/app/a.html" target="_blank" rel="noopener noreferrer">Try Version A ↗</a> ·
+        <a href="https://jivexperimenters.github.io/group-business/app/shop.html" target="_blank" rel="noopener noreferrer">Try Shop Requests ↗</a> ·
+        <a href="https://github.com/JivExperimenters/group-business" target="_blank" rel="noopener noreferrer">View Group Repo ↗</a> ·
+        <a href="https://github.com/JivExperimenters/group-business/blob/main/improve.md" target="_blank" rel="noopener noreferrer">Group Improve ↗</a>
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>What I Personally Built, Reviewed &amp; Checked</h2>
+      <ul>
+        <li><strong>What I Built:</strong> Implemented the core pricing, validation, and date-band rules in <code>app/src/lib/quote.js</code> (standard/heavyweight/long-sleeve blanks, per-color print, screen setup, and +15% rush logic), set up the publish script and initial React build (<a href="https://github.com/JivExperimenters/group-business/pull/36" target="_blank" rel="noopener noreferrer">PR #36</a>), completed my <code>D1–D14</code> AI-review sign-offs and <code>D3</code> choice in <code>plan.md</code> (<a href="https://github.com/JivExperimenters/group-business/pull/44" target="_blank" rel="noopener noreferrer">PR #44</a>), and implemented the shirt editor &amp; design storage logic in <code>design.js</code> and <code>storage.js</code> (<a href="https://github.com/JivExperimenters/group-business/issues/46" target="_blank" rel="noopener noreferrer">Issue #46</a>).</li>
+        <li><strong>What I Checked for My Teammate:</strong> Ran full keyboard-only and <code>375px</code> phone checks on Minh's <a href="https://github.com/JivExperimenters/group-business/issues/28" target="_blank" rel="noopener noreferrer">Version B &amp; Shop (#28)</a> and <a href="https://github.com/JivExperimenters/group-business/issues/29" target="_blank" rel="noopener noreferrer">Version A (#29)</a>—verifying empty-quantity error focus, <code>Next</code>/<code>Back</code> keyboard flow, <code>Clear Demo Data</code>, date picker, and reload persistence—and reviewed Minh's PRs (<a href="https://github.com/JivExperimenters/group-business/pull/33" target="_blank" rel="noopener noreferrer">#33</a>, <a href="https://github.com/JivExperimenters/group-business/pull/34" target="_blank" rel="noopener noreferrer">#34</a>, <a href="https://github.com/JivExperimenters/group-business/pull/38" target="_blank" rel="noopener noreferrer">#38</a>).</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Outside-Team Peer Review, Fixes &amp; Retry</h2>
+      <ul>
+        <li><strong>Where the Outside Reviewer Got Stuck (<a href="https://github.com/JivExperimenters/group-business/issues/47" target="_blank" rel="noopener noreferrer">Issue #47</a>):</strong> An outside-team tester (<strong>JL</strong>) ran Version B without coaching (`2:50`) and got stuck on what <strong>"Rush"</strong> meant and what <strong>"Front Colors"</strong> counted.</li>
+        <li><strong>What Changed (<a href="https://github.com/JivExperimenters/group-business/pull/50" target="_blank" rel="noopener noreferrer">PR #50</a>):</strong> Clarified the Rush timing explanation and Front Ink Colors wording/labels in Version B.</li>
+        <li><strong>Retry Result:</strong> On Round 2 (Version B after PR #50), JL got stuck nowhere and saved demo request <code>CTQ-A43ABB4E</code>, confirming it persisted after reload. (On Round 3 in Version A, JL also got stuck nowhere and noted <em>"Screen setup"</em> wording could be clearer.)</li>
+        <li><strong>Research &amp; Plan Issues Resolved:</strong> Addressed research and explain-back feedback across <a href="https://github.com/JivExperimenters/group-business/issues?q=is%3Aissue+state%3Aclosed" target="_blank" rel="noopener noreferrer">Issues #6, #7, #8, #14, and #30 ↗</a>.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>AI Help, Remaining Limits &amp; Next Steps</h2>
+      <ul>
+        <li><strong>AI Help &amp; Verification:</strong> AI tools helped draft React/VitePress scaffolding, test cases, and editor logic. We verified outputs by passing <code>npm test</code> (49+ unit tests across <code>quote.test.js</code>, <code>dates.test.js</code>, <code>design.test.js</code>, and <code>storage.test.js</code>), running keyboard and <code>375px</code> phone checks, and reviewing every decision in <code>D1–D14</code>.</li>
+        <li><strong>Remaining Limits &amp; Next Step:</strong> Requests save locally in browser <code>localStorage</code> (<code>clubthread:requests:v1</code>) as demo estimates only; the Version B Shirt Editor UI (<a href="https://github.com/JivExperimenters/group-business/issues/46" target="_blank" rel="noopener noreferrer">#46</a>) is being hooked up to the completed logic, 12 lint warnings remain in <code>app</code>, and bulk pricing (<a href="https://github.com/JivExperimenters/group-business/issues/48" target="_blank" rel="noopener noreferrer">#48</a>) plus <em>"Screen setup"</em> wording are queued next.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Jivitesh Duddu · New Jersey</span>
+    <nav aria-label="More portfolio information">
+      <a href="research.html">Career direction</a>
+      <a href="https://github.com/JivExperimenters/Jivitesh-Portifolio" target="_blank" rel="noopener noreferrer">Portfolio Repo ↗</a>
+      <a href="https://github.com/JivExperimenters" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/jivitesh-duddu-4001b0320/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </nav>
+  </footer>
+</body>
 </html>
